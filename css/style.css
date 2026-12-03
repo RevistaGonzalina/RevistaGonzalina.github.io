@@ -3,6 +3,8 @@
 /* -------------------------------------------------------- */
 /* PALETA: blanco, azul y amarillo.
    Para cambiar un color de toda la revista, cambia su valor aquí. */
+/* PALETA: burdeos y crema.
+   Para cambiar un color de toda la revista, cambia su valor aquí. */
 :root {
     --blog-size: 800px;
     --sidebar-size: 300px;
@@ -11,96 +13,95 @@
 
     --image-sidebar: url(https://github.com/RevistaGonzalina/RevistaGonzalina/blob/main/img/FGS.jpg?raw=true);
     --body-font: "Nunito";
-    --font-color: #1b2a41;
+    --font-color: #3b0a12;
 
     --border-radius: 0px;
     --padding: 13px;
 
-    --focus-color: #0b57d0;
+    --focus-color: #800020;
     --marquee-duration: 30s;
 
-    --sidebar-color: #cfe4fa;
-    --sidebar-text: #14243b;
-    --sidebar-shadow: rgba(40, 100, 180, 0.35);
+    --sidebar-color: #5e0f1a;
+    --sidebar-text: #fff5e1;
+    --sidebar-shadow: rgba(59, 10, 18, 0.45);
     --sidebar-content-width: 86%;
-    --sidebar-divider: #3b82c4;
+    --sidebar-divider: #dcc8a3;
 
     --header-font: "joyful";
-    --header-color: #1c4f94;
+    --header-color: #800020;
 
-    --bold: #17407a;
-    --italics: #8a5a00;
-    --blockquote: #fff4c2;
-    --accent: #f2c230;
-    --image-deco-border: white;
+    --bold: #5e0f1a;
+    --italics: #9b1d30;
+    --blockquote: #f7ecd4;
+    --accent: #b0303c;
+    --image-deco-border: #fff5e1;
 
-    --quote-color: #ffffff;
+    --quote-color: #fff5e1;
 
-    --background: #ffffff;
-    --background-image: url(../img/dot_pattern_azul.png);
+    --background: #f7ecd4;
+    --background-image: url(../img/dot_pattern_vino.png);
 
-    --links: #1d5fb0;
-    --links-hover: #0b2a52;
+    --links: #9b1d30;
+    --links-hover: #3b0a12;
 
-    --borders: #8db8e8;
-    --body-bg: #ffffff;
-    --body-shadows: rgba(40, 100, 180, 0.35);
+    --borders: #dcc8a3;
+    --body-bg: #fff5e1;
+    --body-shadows: rgba(94, 15, 26, 0.3);
 
-    --nav-links: white;
-    --nav-text: #14243b;
-    --nav-links-hover: #1d5fb0;
-    --nav-text-hover: #ffffff;
-    --nav-activo: #ffd54a;
-    --nav-activo-text: #14243b;
+    --nav-links: #fff5e1;
+    --nav-text: #3b0a12;
+    --nav-links-hover: #b0303c;
+    --nav-text-hover: #fff5e1;
+    --nav-activo: #dcc8a3;
+    --nav-activo-text: #3b0a12;
 
-    --footer-text: #14243b;
-    --footer-link: #1d5fb0;
+    --footer-text: #3b0a12;
+    --footer-link: #9b1d30;
 
-    /* MARCO DORADO de los recuadros y del panel lateral:
-       --encaje = la imagen, --encaje-recorte = cuánto de la imagen es esquina (arriba derecha abajo izquierda),
-       --encaje-grosor = qué tan ancho se dibuja en los recuadros y --encaje-grosor-lateral en el panel */
-    --encaje: url(../img/bordes/borde-festoneado.png);
+    /* BORDE de los recuadros y del panel lateral */
+    --encaje: url(../img/bordes/borde-vino.png);
     --encaje-recorte: 8;
     --encaje-grosor: 12px;
     --encaje-grosor-lateral: 12px;
 
     @media (prefers-color-scheme: dark) {
-        --image-sidebar: url(https://github.com/RevistaGonzalina/RevistaGonzalina/blob/main/img/FGS.jpg?raw=true);
-        --font-color: #e8f1ff;
+        --font-color: #f7ecd4;
 
-        --focus-color: #ffd54a;
+        --focus-color: #dcc8a3;
 
-        --sidebar-color: #0d2240;
-        --sidebar-text: #eaf3ff;
-        --sidebar-shadow: rgba(90, 150, 230, 0.35);
-        --sidebar-divider: #5b9be0;
+        --sidebar-color: #5e0f1a;
+        --sidebar-text: #fff5e1;
+        --sidebar-shadow: rgba(0, 0, 0, 0.5);
+        --sidebar-divider: #dcc8a3;
 
-        --header-color: #ffd54a;
-        --bold: #ffe28a;
-        --italics: #9fcbff;
-        --blockquote: #14305a;
-        --accent: #f2c230;
-        --image-deco-border: #0a1a33;
+        --header-color: #e6d7b9;
+        --bold: #fff5e1;
+        --italics: #efc3b0;
+        --blockquote: #5a1320;
+        --accent: #c9505c;
+        --image-deco-border: #3b0a12;
 
-        --background: #07111f;
-        --background-image: url(../img/dot_pattern_azul_dark.png);
+        --background: #2a070e;
+        --background-image: url(../img/dot_pattern_vino_oscuro.png);
 
-        --links: #8fc4ff;
+        --links: #f2c6b4;
         --links-hover: #ffffff;
 
-        --borders: #2f5f9e;
-        --body-bg: #0e1d35;
-        --body-shadows: rgba(90, 150, 230, 0.35);
+        --borders: #7a2a36;
+        --body-bg: #430c16;
+        --body-shadows: rgba(0, 0, 0, 0.45);
 
-        --nav-links: #153a6b;
-        --nav-text: #ffffff;
-        --nav-links-hover: #ffd54a;
-        --nav-text-hover: #14243b;
-        --nav-activo: #ffd54a;
-        --nav-activo-text: #14243b;
+        --nav-links: #7a1526;
+        --nav-text: #fff5e1;
+        --nav-links-hover: #dcc8a3;
+        --nav-text-hover: #3b0a12;
+        --nav-activo: #dcc8a3;
+        --nav-activo-text: #3b0a12;
 
-        --footer-text: #ffffff;
-        --footer-link: #8fc4ff;
+        --footer-text: #f7ecd4;
+        --footer-link: #f2c6b4;
+
+        --encaje: url(../img/bordes/borde-vino-oscuro.png);
     }
 }
 
@@ -114,6 +115,13 @@
     font-family: "Rainyhearts";
     font-display: swap;
     src: url(../fonts/rainyhearts.ttf);
+}
+
+@font-face {
+    font-family: "Lora";
+    font-weight: 400 700;
+    font-display: swap;
+    src: url(../fonts/Lora-Variable.ttf);
 }
 
 @font-face {
@@ -344,7 +352,7 @@ nav a {
     &:hover {
         background-color: var(--nav-links-hover);
         color: var(--nav-text-hover);
-        box-shadow: 0 8px 12px rgba(10, 40, 90, 0.25);
+        box-shadow: 0 8px 12px rgba(59, 10, 18, 0.3);
         transform: translateY(-2px);
     }
 }
