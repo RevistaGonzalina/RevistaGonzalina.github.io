@@ -33,8 +33,8 @@
                 descripcion: "Artículos sobre las problemáticas que vivimos como estudiantes y sobre cómo podemos apoyarnos entre compañeros."
             },
             {
-                id: "logros", titulo: "Logros", url: "logros.html", tipo: "articulos",
-                descripcion: "Reconocimientos, premios y metas alcanzadas por estudiantes, cursos y por todo nuestro plantel."
+                id: "consejos", titulo: "Consejos", url: "consejos.html", tipo: "articulos",
+                descripcion: "Consejos de estudiantes para estudiantes: cómo estudiar mejor, convivir y cuidar nuestro bienestar."
             },
             {
                 id: "cultura", titulo: "Cultura estudiantil", url: "cultura.html", tipo: "articulos",
@@ -57,6 +57,8 @@
        =================================================================== */
     var DATOS = window.REVISTA_DATOS || { articulos: [], fotos: [] };
     DATOS.articulos = DATOS.articulos || [];
+    // la sección "logros" ahora se llama "consejos": los artículos viejos pasan a la nueva
+    DATOS.articulos.forEach(function (a) { if (a.seccion === "logros") a.seccion = "consejos"; });
     DATOS.fotos = DATOS.fotos || [];
     DATOS.cuestionarios = DATOS.cuestionarios || [];
 

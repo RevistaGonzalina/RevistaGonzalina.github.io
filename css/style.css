@@ -11,7 +11,7 @@
     --image-sidebar-size: 20%;
     --content-gap: 10px;
 
-    --image-sidebar: url(https://github.com/RevistaGonzalina/RevistaGonzalina/blob/main/img/FGS.jpg?raw=true);
+    --image-sidebar: url(../img/FGS.png);
     --body-font: "Nunito";
     --font-color: #3b0a12;
 
@@ -913,12 +913,12 @@ footer a {
 
     #sidebar .description {
         font-size: 1em;
-        flex-basis: 65%;
+        flex-basis: 58%;
         padding: 20px 0;
     }
 
     #sidebar .icon {
-        flex-basis: 30%;
+        flex-basis: 38%;
     }
 
     nav {

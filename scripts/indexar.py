@@ -24,6 +24,7 @@ CARPETA_FOTOS = RAIZ / "fotos"
 CARPETA_MINIS = RAIZ / "miniaturas"
 SALIDA = RAIZ / "data" / "contenido.js"
 SECCION_CUESTIONARIOS = "cuestionarios"  # carpeta articulos/cuestionarios/ = quizzes
+RENOMBRADAS = {"logros": "consejos"}  # la sección "Logros" ahora se llama "Consejos"
 
 EXT_FOTOS = {".jpg", ".jpeg", ".png", ".gif", ".webp", ".avif"}
 CLAVES = {"titulo", "autor", "fecha", "resumen", "imagen", "tipo"}
@@ -208,7 +209,7 @@ def leer_articulos(fechas):
 
         articulos.append({
             "id": f"{seccion}/{base}",
-            "seccion": seccion,
+            "seccion": RENOMBRADAS.get(seccion, seccion),
             "titulo": titulo,
             "autor": meta.get("autor", "").strip(),
             "fecha": fecha,
