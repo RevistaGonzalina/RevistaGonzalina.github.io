@@ -2,7 +2,7 @@ titulo: Sin respiro hasta la meta: así se vivió el Iron Runner
 autor: EQUIPO DE ESCRITORAS
 fecha: 2026-12-07
 resumen: Pocos eventos logran reunir a todo el colegio en torno a una misma emoción. El Iron Runner, la carrera de obstáculos que se realiza en la institución, es una de ellas.
-imagen: C:\Users\Mischa_AkirA\descargas\iron runner
+imagen: https://img.magnific.com/vector-gratis/ninos-corriendo_1308-35649.jpg?semt=ais_hybrid&w=740&q=80
 
 **Pocos eventos logran reunir a todo el colegio en torno a una misma emoción. El Iron Runner, la carrera de obstáculos que se realiza en la institución, es una de ellas.**
 
