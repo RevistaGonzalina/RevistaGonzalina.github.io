@@ -8,7 +8,7 @@
 :root {
     --blog-size: 800px;
     --sidebar-size: 300px;
-    --image-sidebar-size: 20%;
+    --image-sidebar-size: minmax(20%, 1fr);
     --content-gap: 10px;
 
     --image-sidebar: url(../img/FGS.png);
