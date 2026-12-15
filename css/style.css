@@ -11,7 +11,7 @@
     --image-sidebar-size: minmax(20%, 1fr);
     --content-gap: 10px;
 
-    --image-sidebar: url(../img/FGS.png);
+    --image-sidebar: url(../img/colegio.jpg);
     --body-font: "Nunito";
     --font-color: #3b0a12;
 
@@ -258,7 +258,7 @@ main > section {
     height: 100vh;
     background-image: var(--image-sidebar);
     background-size: cover;
-    background-position: center;
+    background-position: 45% 60%;
     grid-area: image;
     position: sticky;
     top: 0;
